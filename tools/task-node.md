@@ -1,0 +1,1 @@
+# Task Node Guide\n\nSee [tasknode.postfiat.org](https://tasknode.postfiat.org) and the community documentation at [agtico.github.io/tasknode](https://agtico.github.io/tasknode/).\n\n*Contributions welcome — add setup guides, tips, and workflow examples via PR.*

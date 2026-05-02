@@ -1,0 +1,43 @@
+{
+  "snapshot_id": "pft-adoption-2026-05-02",
+  "snapshot_end_utc": "2026-05-02T18:00:02Z",
+  "windows": {
+    "seven_day_start": "2026-04-25T18:00:02Z",
+    "thirty_day_start": "2026-04-02T18:00:02Z"
+  },
+  "infrastructure": {
+    "validators_active": 45,
+    "unl_count": 5,
+    "unl_30d_agreement": "100.00%",
+    "current_ledger": 2445059,
+    "node_version": "1.0.4",
+    "core_repos": 9,
+    "repos_pushed_7d": 3
+  },
+  "contributors": {
+    "total_accounts": 897,
+    "human_estimate": 156,
+    "active_7d": 52,
+    "active_30d": 74,
+    "new_7d": 8,
+    "bots_flagged": 733
+  },
+  "task_node": {
+    "total_memos": 13541,
+    "memos_7d": 1021,
+    "daily_avg_7d": 145.9
+  },
+  "rewards": {
+    "recipients_7d": 53,
+    "pft_distributed_7d": 3729827,
+    "recipients_30d": 84,
+    "pft_distributed_30d": 13963958
+  },
+  "unavailable": [
+    "task_completion_rate",
+    "cohort_retention",
+    "task_refusal_rate",
+    "pft_price",
+    "trading_agent_pnl"
+  ]
+}

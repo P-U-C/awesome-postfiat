@@ -1,0 +1,1 @@
+# Explorer Guide\n\nThe Post Fiat testnet explorer is at [explorer.testnet.postfiat.org](https://explorer.testnet.postfiat.org).\n\nKey pages:\n- [Validators](https://explorer.testnet.postfiat.org/network/validators) — live validator count, UNL, agreement scores\n- Network topology and ledger state\n\n*Contributions welcome — add explorer tips and guides via PR.*
